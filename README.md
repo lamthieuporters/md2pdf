@@ -1,6 +1,7 @@
 # Paperdown — Markdown to PDF Converter
 
 Paperdown is a browser-only Markdown editor with a live, print-ready preview. It parses Markdown with `marked`, sanitizes the generated HTML with DOMPurify, and uses the browser print engine for A4 PDF output.
+Link: https://lamthieuporters.github.io/md2pdf/
 
 ## Install
 
