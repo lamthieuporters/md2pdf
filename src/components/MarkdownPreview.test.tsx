@@ -25,7 +25,7 @@ describe("MarkdownPreview diagrams", () => {
 
     expect(await screen.findByText("Rendered diagram")).toBeInTheDocument();
     expect(document.querySelector('[aria-busy="true"]')).not.toBeInTheDocument();
-    expect(document.querySelector(".diagram-label")).toHaveTextContent("MERMAID");
+    expect(document.querySelector(".diagram-label")).not.toBeInTheDocument();
   });
 
   it("keeps escaped source visible when rendering fails", async () => {

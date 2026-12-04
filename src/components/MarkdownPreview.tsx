@@ -65,15 +65,11 @@ export const MarkdownPreview = forwardRef<HTMLElement, MarkdownPreviewProps>(
               return;
             }
 
-            const label = document.createElement("div");
-            label.className = "diagram-label";
-            label.textContent = kind.toUpperCase();
-
             const viewport = document.createElement("div");
             viewport.className = "diagram-viewport";
             viewport.innerHTML = svg;
 
-            figure.replaceChildren(label, viewport);
+            figure.replaceChildren(viewport);
             figure.classList.remove("diagram-loading");
             figure.classList.add("diagram-rendered");
             figure.removeAttribute("aria-busy");
